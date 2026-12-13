@@ -177,7 +177,7 @@ Detection, tracking, and counting pipeline with configurable zones and counting 
 `YOLOv8` `OpenCV` `Python`
 
 <br/>
-#### 👁️ [SafeSight]()
+#### 👁️ [SafeSight](https://github.com/Maryam024/safesight)
 <br/>
 
 ### 🌐 Full-Stack
