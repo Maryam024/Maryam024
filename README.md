@@ -21,15 +21,6 @@
 
 I'm a final-year Computer Science student who likes taking ML ideas from paper to working, deployable systems. My work sits at the intersection of **computer vision, retrieval-augmented generation, and multimodal learning**, backed by a full-stack background so I can ship what I build.
 
-<table>
-<tr><td width="190">🎓 <b>Education</b></td><td>BS Computer Science, <b>UET Lahore</b> (2023 – 2027)</td></tr>
-<tr><td>💼 <b>Experience</b></td><td>ML Engineer Intern @ <b>Medcare MSO</b> · previously ML Intern @ <b>NCAI</b></td></tr>
-<tr><td>🎯 <b>Interested in</b></td><td>AI/ML research and applied AI</td></tr>
-<tr><td>💬 <b>Ask me about</b></td><td>Computer vision · Medical AI · RAG systems · Full-stack development</td></tr>
-</table>
-
----
-
 ## 🔬 Research
 
 Three DOI-archived preprints on Zenodo, covering RAG robustness, medical VQA, and mental-health NLP.
