@@ -176,26 +176,6 @@ Detection, tracking, and counting pipeline with configurable zones and counting 
 
 `YOLOv8` `OpenCV` `Python`
 
-### 🌐 Full-Stack
-
-#### 🔀 [DevFlow](https://github.com/Maryam024/DevFlow)
-*Project management platform*
-
-MERN-stack tool with real-time updates, Swagger API docs, Jest tests, and Docker-based deployment.
-
-`MongoDB` `Express` `React` `Node.js` `Socket.io` `Docker`
-
-<br/>
-
-#### 💼 [WorkPulse](https://github.com/Maryam024/WorkPulse)
-*Employee productivity monitoring platform*
-
-Activity tracking, OCR-based screenshot analysis, automated reporting via n8n, and a Supabase-backed analytics dashboard.
-
-`Flask` `Supabase` `EasyOCR` `n8n`
-
----
-
 ## 📊 GitHub Stats
 
 <p align="center">
