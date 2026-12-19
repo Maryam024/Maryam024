@@ -214,3 +214,17 @@ Detection, tracking, and counting pipeline with configurable zones and counting 
 <p align="center"><sub>Intro to AI Concepts · Intro to Generative AI & Agents · Plan & Prepare AI Solutions on Azure · Intro to AI Speech Concepts</sub></p>
 </details>
 
+---
+
+## 📫 Let's Connect
+
+<p align="center">
+  <a href="https://www.maryam-dev.me"><img src="https://img.shields.io/badge/🌐_Portfolio-maryam.engineer-2F6F6A?style=for-the-badge"/></a>
+  <a href="https://www.linkedin.com/in/maryam-zaheer4"><img src="https://img.shields.io/badge/💼_LinkedIn-Connect-0A66C2?style=for-the-badge"/></a>
+  <a href="mailto:maryamzaheer2006@gmail.com"><img src="https://img.shields.io/badge/📧_Email-Say_hi-3B5BA5?style=for-the-badge"/></a>
+</p>
+
+<p align="center"><i>Building practical software systems with AI, one project at a time.</i></p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=1F4E5F&height=100&section=footer" wi
+
