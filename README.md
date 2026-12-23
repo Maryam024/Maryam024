@@ -1,13 +1,4 @@
-<!-- ═══════════════ HEADER ═══════════════ -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=1F4E5F&height=200&section=header&text=Maryam%20Zaheer&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=AI%20%2F%20ML%20Engineer%20%C2%B7%20Computer%20Vision%20%C2%B7%20RAG%20Systems&descColor=d9efe9&descAlignY=60&descSize=18" alt="Maryam Zaheer banner"/>
-</p>
 
-<p align="center">
-  <a href="https://github.com/Maryam024">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=14B8A6&center=true&vCenter=true&width=640&lines=Final-year+CS+student+%40+UET+Lahore;Building+retrieval-augmented+%26+multimodal+systems;Medical+AI+%C2%B7+Computer+Vision+%C2%B7+Full-Stack;3+DOI-archived+preprints+on+Zenodo" alt="Typing animation"/>
-  </a>
-</p>
 
 <p align="center">
   <a href="https://www.maryam-dev.me"><img src="https://img.shields.io/badge/Portfolio-2F6F6A?style=for-the-badge&logo=vercel&logoColor=white"/></a>
