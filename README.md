@@ -1,4 +1,4 @@
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=1F4E5F&height=180&section=header&text=Maryam%20Zaheer&fontColor=ffffff&fontSize=42" width="100%"/>
 
 <p align="center">
   <a href="https://www.maryam-dev.me"><img src="https://img.shields.io/badge/Portfolio-2F6F6A?style=for-the-badge&logo=vercel&logoColor=white"/></a>
@@ -167,6 +167,8 @@ Detection, tracking, and counting pipeline with configurable zones and counting 
 
 `YOLOv8` `OpenCV` `Python`
 
+---
+
 ## 📊 GitHub Stats
 
 <p align="center">
@@ -210,12 +212,11 @@ Detection, tracking, and counting pipeline with configurable zones and counting 
 ## 📫 Let's Connect
 
 <p align="center">
-  <a href="https://www.maryam-dev.me"><img src="https://img.shields.io/badge/🌐_Portfolio-maryam.engineer-2F6F6A?style=for-the-badge"/></a>
+  <a href="https://www.maryam-dev.me"><img src="https://img.shields.io/badge/🌐_Portfolio-maryam--dev.me-2F6F6A?style=for-the-badge"/></a>
   <a href="https://www.linkedin.com/in/maryam-zaheer4"><img src="https://img.shields.io/badge/💼_LinkedIn-Connect-0A66C2?style=for-the-badge"/></a>
   <a href="mailto:maryamzaheer2006@gmail.com"><img src="https://img.shields.io/badge/📧_Email-Say_hi-3B5BA5?style=for-the-badge"/></a>
 </p>
 
 <p align="center"><i>Building practical software systems with AI, one project at a time.</i></p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=1F4E5F&height=100&section=footer" wi
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=1F4E5F&height=100&section=footer" width="100%"/>
