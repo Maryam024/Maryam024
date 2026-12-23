@@ -1,3 +1,7 @@
+<!-- ═══════════════ HEADER ═══════════════ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=1F4E5F&height=200&section=header&text=Maryam%20Zaheer&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=AI%20%2F%20ML%20Engineer%20%C2%B7%20Computer%20Vision%20%C2%B7%20RAG%20Systems&descColor=d9efe9&descAlignY=60&descSize=18" alt="Maryam Zaheer banner"/>
+</p>
 
 <p align="center">
   <a href="https://github.com/Maryam024">
